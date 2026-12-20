@@ -1,0 +1,7 @@
+interface:
+  display_name: "血肉科技 · FleshTech"
+  short_description: "用三维医学解剖动画，揭开日常物品运转时藏着的猎奇生物本能"
+  default_prompt: "用 $fleshtech 制作一段打印机为什么要把纸吸回去的三维伪科普短片。"
+  icon_small: "./assets/logo.png"
+  icon_large: "./assets/logo.png"
+  brand_color: "#FF5138"
