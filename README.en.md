@@ -35,4 +35,16 @@ Deliver an MP4 and the editable scene.
 
 The instructions and [three examples](fleshtech/references) are in Chinese. You can request a different output language. Choose restrained, uncanny (default), or intense. The anatomy is fictional.
 
-The package contains the Skill and examples. Video production requires a compatible renderer, speech synthesis, fonts and an encoder. The demos use Three.js, Chrome, Playwright and FFmpeg. You can request a script or storyboard without a rendering setup.
+## Version 2.0
+
+The download includes a shared Three.js engine, 24 reference frames and four editable films with Mandarin voice clips and timed sound effects. [Compare the four examples](fleshtech/references/visual-quality.md). With Python 3.10+, Chrome with WebGL 2, Chinese fonts, FFmpeg and FFprobe installed, run these commands from the parent directory of the extracted skill.
+
+~~~sh
+python -m pip install numpy scipy playwright Pillow
+python fleshtech/scripts/start.py RV rv-demo
+cd rv-demo
+python run.py preview
+python run.py film
+~~~
+
+Use --new for a different subject. The agent writes the scene and supplies new narration. [Production guide](fleshtech/references/production.md).

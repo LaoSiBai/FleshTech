@@ -19,6 +19,14 @@
 
 [读这集的分镜与建模笔记 →](fleshtech/references/mouse.md)
 
+## 2.0 · 从完整工程开始
+
+![显卡的外壳、剖面和蠕动器官](fleshtech/assets/visual-benchmarks/GPU.jpg)
+
+新对话也能读取同一批视觉基准。选一个接近的样片，检查它的镜头、形变和材质，再为新对象建模。每个工程都含可编辑场景、中文合成旁白、时间表与声效。
+
+[房车](fleshtech/assets/visual-benchmarks/RV.jpg) · [光猫](fleshtech/assets/visual-benchmarks/ONT.jpg) · [显像管电视](fleshtech/assets/visual-benchmarks/Television.jpg) · [工程与验收指南](fleshtech/references/production.md)
+
 ## 从一个动作开始
 
 FleshTech 用医学教学片的口吻讲虚构生理学。先找一个每个人都见过的小动作，再从物件本身的缝隙、开口和磨损，推演出一套能动起来的器官。剖面里还会留下一两处用途不明的组织。
@@ -69,6 +77,16 @@ $fleshtech 做一条 30 秒的雨伞解剖动画，解释它为什么会被风�
 
 ## 运行条件
 
-写设定、旁白和分镜只需能读取 Skill 的创作环境。成片需要环境提供三维渲染、语音合成、中文字体和视频编码工具。这里的样片采用 Three.js、Chrome、Playwright 和 FFmpeg 制作，旁白使用合成语音。安装包包含创作规则与三份示例，渲染软件、语音服务和现成三维模型需另备或在制作时生成。
+写设定、旁白和分镜只需能读取 Skill 的创作环境。成片需要环境提供三维渲染、语音合成、中文字体和视频编码工具。安装包包含 Three.js 与其许可、共享引擎、四套工程和 24 帧视觉参考。准备 Python 3.10+、支持 WebGL 2 的 Chrome、FFmpeg 及 FFprobe。以下命令从下载解压后的父目录复现房车，安装依赖后可离线渲染。
+
+~~~sh
+python -m pip install numpy scipy playwright Pillow
+python fleshtech/scripts/start.py RV rv-demo
+cd rv-demo
+python run.py preview
+python run.py film
+~~~
+
+新题材用 --new 创建工作副本，由 AI 编写新场景并制作配音。详见[制作流程](fleshtech/references/production.md)。
 
 默认横屏 16∶9、中文解说、白色器官引线，无品牌角标。把时长、语言或画幅写进提示即可修改。所有解剖设定均为虚构。
